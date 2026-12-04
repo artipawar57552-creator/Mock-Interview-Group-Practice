@@ -1,3 +1,4 @@
+META XML FILE ---->
 <?xml version="1.0" encoding="UTF-8"?>
 <LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
    <apiVersion>66.0</apiVersion>
@@ -6,3 +7,334 @@
        <target>lightning__FlowScreen</target>
    </targets>
 </LightningComponentBundle>
+
+
+HORIZONTAL ALIGN--->HTML
+
+<template>
+    <lightning-layout>
+       <lightning-layout-item size="12" class="slds-box">
+          BOX1.1
+       </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout class="slds-m-top_large">
+
+       <lightning-layout-item size="6" class="slds-box">
+          BOX2.1
+            <lightning-layout>    
+                <lightning-layout-item size="6" class="slds-box">BOX3.1</lightning-layout-item>
+            </lightning-layout>
+       </lightning-layout-item>
+
+
+       <lightning-layout-item size="6" class="slds-box">
+          BOX2.2
+          <lightning-layout>    
+               <lightning-layout-item size="6" class="slds-box">BOX3.2</lightning-layout-item>  
+          </lightning-layout>
+       </lightning-layout-item>  
+
+       </lightning-layout>
+
+<lightning-layout class="slds-m-top_large">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="start">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1start
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1start
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1start
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1start
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="center">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1center
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1center
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1center
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1center
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="end">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1end
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1end
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1end
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1end
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="space">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1space
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1space
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1space
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1space
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="spread">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1spread
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1spread
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1spread
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1spread
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="stretch">
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1 stretch
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1 stretch
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX2.1 stretch
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BBOX2.1 stretch
+   </lightning-layout-item>
+</lightning-layout>
+
+<lightning-layout class="slds-m-top_large" horizontal-align="center">
+   <lightning-layout-item size="1" class="slds-box" alignment-bump="Right">
+    BOX3.1 bump Right
+   </lightning-layout-item> 
+   <lightning-layout-item size="1" class="slds-box" alignment-bump="Right">
+    BOX3.2center right
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box" alignment-bump="Right">
+    BOX3.3center
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box" alignment-bump="Right">
+    BOX3.4 bump Right
+   </lightning-layout-item>
+</lightning-layout>
+</template>
+
+
+VERTICAL ALIGNMENT--->HTML
+<template>
+<Lightning-layout>
+    <lightning-layout-item size="1" class="slds-box">
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+    </lightning-layout-item>  
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+</lightning-layout>
+
+<Lightning-layout class="slds-m-top_medium" vertical-align="start" horizontal-align="space">
+    <lightning-layout-item size="1" class="slds-box">
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 START
+             </lightning-layout-item>
+          </lightning-layout>
+          
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+    </lightning-layout-item>  
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+</lightning-layout>
+
+<Lightning-layout class="slds-m-top_medium" vertical-align="center" horizontal-align="center">
+    <lightning-layout-item size="1" class="slds-box">
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 CENTER
+             </lightning-layout-item>
+          </lightning-layout>
+          
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+    </lightning-layout-item>  
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+</lightning-layout>
+
+<Lightning-layout class="slds-m-top_medium" vertical-align="end">
+    <lightning-layout-item size="1" class="slds-box">
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 END
+             </lightning-layout-item>
+          </lightning-layout>
+          
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+    </lightning-layout-item>  
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+</lightning-layout>
+
+<Lightning-layout class="slds-m-top_medium" vertical-align="stretch">
+    <lightning-layout-item size="1" class="slds-box">
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 STRETCH
+             </lightning-layout-item>
+          </lightning-layout>
+          
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+    </lightning-layout-item>  
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+</lightning-layout>
+
+<Lightning-layout class="slds-m-top_medium" vertical-align="center" horizontal-align="center">
+    <lightning-layout-item size="1" class="slds-box" >
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 CENTER
+             </lightning-layout-item>
+          </lightning-layout>
+          
+        <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box"> 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+          <lightning-layout>
+             <lightning-layout-item size="12" class="slds-box" > 
+               BOX1.1 
+             </lightning-layout-item>
+          </lightning-layout>
+    </lightning-layout-item>  
+   <lightning-layout-item size="1" class="slds-box" alignment-bump="top">
+    BOX1.1 top bump
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box">
+    BOX1.1
+   </lightning-layout-item>
+   <lightning-layout-item size="1" class="slds-box" alignment-bump="bottom">
+    BOX1.1 bottom bump
+   </lightning-layout-item>
+</lightning-layout>
+</template>
